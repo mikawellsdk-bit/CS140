@@ -1,0 +1,192 @@
+body {
+    background-color: #e1ab9f;
+    color: rgb(41, 37, 32);
+    font-family:Georgia, 'Times New Roman', Times, serif
+     font-size: 18px;
+    text-shadow: 2px white
+}
+
+main{
+    border: thin solid rgb(141, 55, 21)
+}
+.nav-button {
+  display: inline-block;
+  padding: 10px 16px;
+  margin: 5px;
+  background-color: #8b4a3b;
+  color: rgb(246, 225, 225);
+  text-decoration: none;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.nav-button:hover {
+  background-color: #663629;
+}
+
+h1 {
+    color: rgb(61, 29, 17);
+    text-align: center;
+    background-color:rgb(240, 203, 183)
+
+}
+
+#wrapper {
+    width: 900px;
+    margin: 0 auto;
+    line-height: 30px;
+    text-transform: capitalize;
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
+
+.pastry {
+  width: 800px;
+  height: auto;
+}
+
+.icecreamfig {
+    text-align: center;
+    img {
+    width: 500px;
+    height: auto;
+    border: 5px solid rgb(104, 19, 14);
+    width: 150px;idth
+    overflow: hidden;
+    float: :right
+
+}
+  
+.love 
+  width: 200px;
+  height: 260px;
+  margin: 40px;
+  padding: 45px;
+  border: 6px solid pink;
+  border-radius: 12px;
+  box-shadow: 3px 3px 8px red;
+  background-color : rgb(231, 245, 146)
+}
+.Bakery {
+    background-color: rgb(251, 183, 243) ;
+     margin: 20px;
+     border-radius: 20px;
+     width: 900px;
+  height: 560px;
+}
+
+----------------------
+body{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    margin:0;
+}
+
+html{
+    margin: 0;
+}
+
+header {
+    background-color: rgb(210, 255, 248);
+}
+
+header h1{
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.nav-button {
+    display: inline-block;
+    padding: 10px 16px;
+    background-color: #8b4a3b;
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.nav-button:hover {
+    background-color: #663629;
+}
+.mainrow {
+    display: flex;
+}
+
+.sidebar{
+    width: 25%;
+}
+
+main{
+    width:75%;
+}
+.article-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.article {
+    border: 3px solid rgb(255, 37, 124);
+    border-radius: 10px;
+    width: 250px;
+    overflow: hidden;
+}
+
+.article img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.article h2 {
+    margin:0
+}
+
+.article a {
+    display: block;
+    padding: 10px;
+    background-color: rgb(231, 189, 202);
+    width: 60%;
+    margin: 0px auto 5px auto;
+    border-radius: 5px;
+    color: rgb(234, 245, 255);
+}
+
+
+@media only screen and (max-width: 680px) {
+    .mainrow {
+    flex-direction: column-reverse;
+    align-items: center;
+    }
+
+    .sidebar{
+    width: 100%;
+    }
+
+    main {
+        width: 100%;
+    }
+    .article {
+        width: 95%;
+    }
+}
+
+@media print{
+    nav {
+        display:none;
+    }
+    .sidebar{
+        display:none;
+    }
+    body{
+        font-family: 'Courier New', Courier, monospace;
+    }
+    .article{
+        break-inside: avoid
+    }
+}

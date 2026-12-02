@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+    background-color: #e1ab9f;
+    color: #3d1d11;
+    font-family: Georgia, "Times New Roman", Times, serif;
+    line-height: 1.6;
+}
+
+header h1 {
+    margin: 0;
+    padding: 24px 16px;
+    background-color: #f0cbb7;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    padding: 16px;
+}
+
+.nav-button {
+    padding: 10px 16px;
+    background-color: #8b4a3b;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.nav-button:hover,
+.nav-button[aria-current="page"] {
+    background-color: #663629;
+}
+.bakery-section {
+    margin: 32px auto;
+    padding: 24px;
+    background-color: #fff7f0;
+    border-radius: 14px;
+}
+
+.bakery-content {
+    display: grid;
+    grid-template-columns: minmax(220px, 1fr) 1.5fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.bakery-content figure {
+    margin: 0;
+}
+
+.bakery-content img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.bakery-info h3 {
+    margin-bottom: 4px;
+}
+
+@media (max-width: 650px) {
+    .bakery-content {
+        grid-template-columns: 1fr;
+    }
+}

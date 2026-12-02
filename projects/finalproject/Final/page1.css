@@ -1,0 +1,104 @@
+body {
+    margin: 0;
+    background-color: #e1ab9f;
+    color: #3d1d11;
+    font-family: Georgia, "Times New Roman", Times, serif;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+#wrapper {
+    width: min(1000px, calc(100% - 32px));
+    margin: 0 auto;
+}
+
+header h1 {
+    padding: 16px;
+    background-color: #f0cbb7;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.nav-button {
+    display: inline-block;
+    padding: 10px 16px;
+    background-color: #8b4a3b;
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.nav-button:hover {
+    background-color: #663629;
+}
+
+.nav-button2 {
+    background-color:  #fff;
+    color: #8b4a3b;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 6px;
+    display: table;
+    margin: 24px auto;
+}
+main h1 {
+    text-align: center;
+}
+
+main h2 {
+    text-align: center;
+}
+
+.bakery {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin: 24px 0;
+    padding: 24px;
+    background-color: #fff7f0;
+    border-radius: 16px;
+}
+
+.bakery-figure {
+    flex: 1;
+    margin: 0;
+    text-align: center;
+}
+
+.pastry {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    margin: 0 auto;
+    border: 4px solid #68130e;
+    border-radius: 12px;
+}
+
+figcaption {
+    font-size: 14px;
+    text-align: center;
+}
+
+.bakery p {
+    flex: 1;
+    margin: 0;
+}
+
+footer {
+    padding: 16px;
+    text-align: center;
+}
+
+@media (max-width: 650px) {
+    .bakery {
+        flex-direction: column;
+    }
+}
