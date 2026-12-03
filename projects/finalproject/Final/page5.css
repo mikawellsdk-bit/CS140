@@ -1,109 +1,73 @@
-
 body {
-    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     margin: 0;
-    background-color: #ffd5f1;
-    color: #490528;
+    background-color: #e1ab9f;
+    color: #3d1d11;
+    font-family: Georgia, "Times New Roman", Times, serif;
+    line-height: 1.6;
 }
 
-header {
-    background-color: #beefec;
-    color: rgb(169, 1, 74);
+header h1 {
+    margin: 0;
+    padding: 24px 16px;
+    background-color: #f0cbb7;
     text-align: center;
-    padding: 25px;
 }
 
 nav {
-    background-color: #af95f3;
-    padding: 15px;
+    padding: 16px;
     text-align: center;
 }
 
-nav a {
+.nav-button {
+    display: inline-block;
+    margin: 5px;
+    padding: 10px 16px;
+    background-color: #8b4a3b;
     color: white;
     text-decoration: none;
-    margin: 15px;
+    border-radius: 6px;
+}
+
+.nav-button:hover,
+.nav-button[aria-current="page"] {
+    background-color: #663629;
 }
 
 main {
-    display: flex;
-    flex-direction: row;
-    gap: 25px;
-    padding: 25px;
-    align-items: flex-start;
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
 }
 
-
-.table-section {
-    flex: 3;
-    background-color: rgb(159, 220, 223);
-    padding: 20px;
-    border-radius: 8px;
-}
-
-
-.sidebar {
-    flex: 1;
-    padding: 20px;
-    border-radius: 8px;
+main h2,
+.intro {
+    text-align: center;
 }
 
 table {
     width: 100%;
     border-collapse: collapse;
+    background-color: #fff7f0;
 }
 
 caption {
-    font-size: 18px;
+    padding: 10px;
     font-weight: bold;
+}
+
+th,
+td {
     padding: 12px;
+    border: 1px solid #d8b5a5;
+    text-align: left;
+    vertical-align: top;
 }
 
 thead {
-    background-color: #0eadb2;
-    color: white;
+    background-color: #f0cbb7;
 }
-
-th {
-    padding: 12px;
-    border: 1px solid black;
-}
-
-
-td {
-    padding: 12px;
-    border: 1px solid black;
-    text-align: center;
-}
-
-tbody tr:nth-child(even) {
-    background-color: #f59fc1;
-}
-
-tbody tr:nth-child(odd) {
-    background-color: rgb(192, 240, 239);
-}
-
 
 footer {
-    background-color: #c44cbc;
-    color: white;
+    padding: 16px;
     text-align: center;
-    padding: 15px;
-}
-
-@media (max-width: 650px) {
-    main {
-        flex-direction: column;
-    }
-
-    .table-section,
-    .sidebar {
-        width: 100%;
-        box-sizing: border-box;
-    }
-
-    table {
-        font-size: 13px;
-    }
 }

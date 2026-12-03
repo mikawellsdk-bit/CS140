@@ -48,6 +48,11 @@ nav {
     display: table;
     margin: 24px auto;
 }
+
+.nav-button:hover,
+.nav-button[aria-current="page"] {
+    background-color: #663629;
+}
 main h1 {
     text-align: center;
 }
@@ -92,10 +97,15 @@ figcaption {
     margin: 0;
 }
 
+#video {
+    text-align: center;
+    margin: 20px auto;
+}
 footer {
     padding: 16px;
     text-align: center;
 }
+
 
 @media (max-width: 650px) {
     .bakery {
