@@ -1,11 +1,78 @@
 body {
-    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: #f4f1e8;
+    color: #253b35;
+    font-family: Verdana, Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header,
+footer {
+    background-color: #315c50;
+    color: white;
+    padding: 18px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p,
+footer p {
+    margin: 5px 0;
+}
+
+nav {
+    background-color: #d9e7df;
+    padding: 12px;
+    text-align: center;
 }
 
 nav a {
-    color: green;
+    color: #253b35;
+    display: inline-block;
+    margin: 5px 10px;
+    padding: 6px 10px;
+    text-decoration: none;
 }
 
-.current {
-    color: black;
+nav a:hover,
+nav a[aria-current="page"] {
+    background-color: #315c50;
+    color: white;
+}
+
+main {
+    background-color: white;
+    margin: 24px auto;
+    max-width: 850px;
+    padding: 24px;
+}
+
+.home {
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.86), rgba(255, 255, 255, 0.86)),
+        url("fck.JPG"),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36'%3E%3Ccircle cx='4' cy='4' r='1.5' fill='%23d9e7df'/%3E%3C/svg%3E");
+    background-repeat: no-repeat, no-repeat, repeat;
+    background-position: center, right 16px top 16px, left top;
+    background-size: cover, 120px auto, 36px 36px;
+}
+
+.home ul {
+    list-style-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12'%3E%3Ccircle cx='6' cy='6' r='5' fill='%23315c50'/%3E%3C/svg%3E");
+}
+
+figure {
+    margin: 20px 0;
+}
+
+img {
+    max-width: 100%;
+}
+
+figcaption {
+    color: #52665f;
+    font-size: 0.9em;
 }
