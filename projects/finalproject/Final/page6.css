@@ -1,9 +1,13 @@
+* {
+    box-sizing: border-box;
+}
 body {
     margin: 0;
     background-color: #e1ab9f;
     color: #3d1d11;
     font-family: Georgia, "Times New Roman", Times, serif;
     line-height: 1.6;
+    overflow-x: hidden;
 }
 
 header h1 {
@@ -85,9 +89,49 @@ input[type="submit"] {
     font: inherit;
     border: 0;
     border-radius: 6px;
+    border: 1px solid #b58c7d;
+    border-radius: 5px;
 }
 
 footer {
     padding: 16px;
     text-align: center;
+}
+
+@media (max-width: 800px) {
+    main {
+        width: 94%;
+    }
+
+    form {
+        width: 100%;
+    }
+}
+
+@media (max-width: 650px) {
+    nav {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .nav-button {
+        display: block;
+        width: 100%;
+        margin: 5px 0;
+        text-align: center;
+    }
+
+    main {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    fieldset {
+        padding: 16px;
+    }
+
+    input[type="submit"] {
+        width: 100%;
+    }
 }

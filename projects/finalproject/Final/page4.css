@@ -1,3 +1,7 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
     margin: 0;
     background-color: #e1ab9f;
@@ -22,6 +26,7 @@ nav {
 }
 
 .nav-button {
+    display: block;
     padding: 10px 16px;
     background-color: #8b4a3b;
     color: white;
@@ -34,7 +39,10 @@ nav {
 .nav-button[aria-current="page"] {
     background-color: #663629;
 }
+
 .bakery-section {
+    width: 90%;
+    max-width: 1100px;
     margin: 32px auto;
     padding: 24px;
     background-color: #fff7f0;
@@ -49,21 +57,66 @@ nav {
 }
 
 .bakery-content figure {
-    margin: 0;
+    margin: 0 0 16px;
 }
 
 .bakery-content img {
     display: block;
     width: 100%;
+    max-width: 350px;
     height: auto;
+    margin: 0 auto;
     border-radius: 10px;
+}
+
+.bakery-content figcaption {
+    margin-top: 8px;
+    text-align: center;
+    font-size: 0.9em;
 }
 
 .bakery-info h3 {
     margin-bottom: 4px;
 }
+.bakery-info a,
+footer a {
+    color: #8b4a3b;
+}
+
+.bakery-info a:hover,
+footer a:hover {
+    color: #663629;
+}
+
+footer {
+    padding: 16px;
+    text-align: center;
+}
+
+
+@media (max-width: 800px) {
+    .bakery-content {
+        grid-template-columns: minmax(180px, 1fr) 1.3fr;
+        gap: 16px;
+    }
+}
+
 
 @media (max-width: 650px) {
+    nav {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .nav-button {
+        width: 100%;
+    }
+
+    .bakery-section {
+        width: 94%;
+        padding: 16px;
+    }
+
     .bakery-content {
         grid-template-columns: 1fr;
     }

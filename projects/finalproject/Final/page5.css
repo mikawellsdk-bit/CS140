@@ -18,7 +18,9 @@ nav {
     text-align: center;
 }
 
-.nav-button {
+.nav-button,
+.nav-button:link,
+.nav-button:visited {
     display: inline-block;
     margin: 5px;
     padding: 10px 16px;
@@ -31,6 +33,14 @@ nav {
 .nav-button:hover,
 .nav-button[aria-current="page"] {
     background-color: #663629;
+}
+
+a {
+    color: #663629;
+}
+
+a:hover {
+    color: #8b4a3b;
 }
 
 main {
